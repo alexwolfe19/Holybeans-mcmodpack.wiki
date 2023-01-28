@@ -1,4 +1,3 @@
-# Holybeans Mods
 - [CoroUtil (by Corosus)](https://www.curseforge.com/minecraft/mc-mods/coroutil)
 - [Auto-Smelt (by brdbrn)](https://www.curseforge.com/minecraft/mc-mods/auto-smelt)
 - [Better Fishing Rods (by TrueRealCursed_Warrior)](https://www.curseforge.com/minecraft/mc-mods/better-fishing-rods)
